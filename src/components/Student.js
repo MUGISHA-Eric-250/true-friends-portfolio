@@ -2,12 +2,6 @@ import React, { useState } from 'react';
 
 function Student({ students }) {
   const [selectedStudent, setSelectedStudent] = useState(null);
-  const [imageErrors, setImageErrors] = useState({});
-
-  const handleImageError = (studentId) => {
-    console.log(`Image failed to load for student ${studentId}`);
-    setImageErrors(prev => ({ ...prev, [studentId]: true }));
-  };
 
   return (
     <div className="card">
